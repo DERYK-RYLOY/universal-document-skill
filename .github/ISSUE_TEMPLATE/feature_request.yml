@@ -1,0 +1,17 @@
+name: New pattern or capability
+description: Suggest a new document-type pattern or a skill improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What should be added and why
+    validations:
+      required: true

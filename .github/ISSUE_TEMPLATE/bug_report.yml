@@ -1,0 +1,22 @@
+name: Skill bug or broken instruction
+description: Report a phase that failed, a script error, or a rule that was unclear.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: phase
+    attributes:
+      label: Phase / file
+      placeholder: "e.g. Phase 4, scripts/extract-assets.ts"
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: Exact error or symptom
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What fixed it

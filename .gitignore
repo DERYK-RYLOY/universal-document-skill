@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build / export artifacts
+assets/out/
+assets/source/
+assets/tiles/
+assets/masks/
+assets/icons/
+assets/grid-*
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment / local paths
+.env
+.env.*
+!.env.example
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Source documents are never committed by default
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+!examples/**/fixtures/**
