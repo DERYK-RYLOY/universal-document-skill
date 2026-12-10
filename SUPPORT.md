@@ -92,22 +92,73 @@ gesture matters more than the size of the number.
 
 ## Crypto — direct transfer
 
-[![Crypto payment cards](https://img.shields.io/badge/QR_cards-coming_here-627EEA?style=flat-square)](SUPPORT.md)
+Pick the coin, scan the code or copy the address, send on the listed network.
 
-Send on the network listed. Wrong-network transfers cannot be recovered, so
-copy the address whole, and always double-check the last four characters.
+<br/>
 
-| Network | Asset |
-|---|---|
-| **Bitcoin** | BTC |
-| **Ethereum** | ETH · USDT-ERC20 · USDC-ERC20 |
-| **Tron** | USDT-TRC20 |
-| **Solana** | SOL · USDC-SPL |
+<div align="center">
 
-> Addresses are handed out on request so cloned scam wallets never outrank the
-> real ones in search. [Open a wallet request](https://github.com/DERYK-RYLOY/universal-document-skill/issues/new?title=wallet%20request)
-> and the current address for your network is posted back, usually within a day.
-> Wallet sets rotate for safety — when you request, you get the live one.
+<img src="assets/support/crypto/btc.png" alt="Bitcoin wallet card — scan or copy" width="620">
+
+</div>
+
+### ₿ Bitcoin — BTC
+
+```
+bc1q37qt0t2t8g2tx567ftzaks32j6s8wdnwuyqljg
+```
+
+Network: **Bitcoin** · Native SegWit (bech32) · no memo needed.
+
+<br/>
+
+<div align="center">
+
+<img src="assets/support/crypto/eth.png" alt="Ethereum wallet card — scan or copy" width="620">
+
+</div>
+
+### Ξ Ethereum — ETH
+
+```
+0xE328E327b87AD1db08120A4D719437d4cE8258f2
+```
+
+Network: **Ethereum (ERC-20)** · works for ETH, USDT, USDC and any ERC-20
+token sent on Ethereum.
+
+<br/>
+
+<div align="center">
+
+<img src="assets/support/crypto/usdt-trc20.png" alt="USDT Tron wallet card — scan or copy" width="620">
+
+</div>
+
+### ₮ USDT — Tron (TRC-20)
+
+```
+TWbEosxsSfVinvFMmZxgc7aSNjqtgMa34L
+```
+
+Network: **Tron (TRC-20)** · cheapest way to send USDT · no memo needed.
+
+---
+
+### How to send, in four steps
+
+1. Open your wallet or exchange withdraw page.
+2. Choose the **exact network** shown above — BTC to Bitcoin, ETH to Ethereum,
+   USDT to **Tron (TRC-20)**.
+3. Paste the address (copy button on the code block), or scan the card's QR.
+4. Check the first four and last four characters match the card. Then confirm.
+
+> **One rule that saves money:** the network matters more than the coin.
+> USDT sent on ERC-20 to the TRC-20 address, or BTC on any other chain, cannot
+> be recovered by anyone. Match the network label exactly.
+
+Every address above is verified — QR code and text decode to the same string,
+with valid network checksums.
 
 ---
 
