@@ -8,6 +8,10 @@
 No lock-in, no paid API, no proprietary model required. Just a procedure, a small
 set of generic Node/TypeScript tools, and an agent with vision.
 
+> **Support this work** — everything here stays free. Small contributions fund the
+> next round of research, testing and documentation. **MTN Uganda MoMo:**
+> `256780344722` · [Full guide](SUPPORT.md)
+
 ---
 
 ## What this is (and what it is not)
