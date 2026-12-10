@@ -40,3 +40,6 @@ desktop.ini
 *.tif
 *.tiff
 !examples/**/fixtures/**
+# Support artwork is part of the repo
+!assets/support/
+!assets/support/**/*.png
