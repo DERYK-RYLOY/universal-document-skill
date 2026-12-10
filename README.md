@@ -8,9 +8,12 @@
 No lock-in, no paid API, no proprietary model required. Just a procedure, a small
 set of generic Node/TypeScript tools, and an agent with vision.
 
-> **Support this work** — everything here stays free. Small contributions fund the
-> next round of research, testing and documentation. **MTN Uganda MoMo:**
-> `256780344722` · [Full guide](SUPPORT.md)
+<div align="center">
+
+[![Support this work — MTN MoMo 256780344722](https://img.shields.io/badge/%F0%9F%92%9B_Support_this_work-MTN_MoMo_256780344722-FFCC00?style=for-the-badge&labelColor=1a1a1a)](SUPPORT.md)
+[![Star this repository](https://img.shields.io/badge/%E2%AD%90_Star-this_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DERYK-RYLOY/universal-document-skill/stargazers)
+
+</div>
 
 ---
 
