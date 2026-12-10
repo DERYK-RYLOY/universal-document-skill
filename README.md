@@ -52,7 +52,7 @@ flowchart TD
     C --> D[Phase 3 · Tile & Transcribe<br/>overlap tiles → vision reads → native-box text nodes]
     D --> E[Phase 4 · Icons<br/>grid-calibrated crops → Otsu → potrace → svgo<br/>+ hand-authored SVG fallback]
     E --> F[Phase 5 · Data Model<br/>typed TS, native coordinates, provenance]
-    F --> G[Phase 6 · Render<br/>pure SVG: fidelity mode | vector mode]
+    F --> G[Phase 6 · Render<br/>pure SVG: fidelity mode or vector mode]
     G --> H[Phase 7 · Export<br/>resvg + sharp + pdf-lib → 8K PNG / SVG / PDF]
     H --> I[Phase 8 · Verify<br/>visual diff, coverage audit, checklist]
     I -->|gaps found| D

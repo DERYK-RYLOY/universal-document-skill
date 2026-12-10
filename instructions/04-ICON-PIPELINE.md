@@ -20,7 +20,7 @@ flowchart TD
     H -->|broken| K[Tune threshold / turdSize / crop]
     K --> H
     K -->|still broken| I
-    I --> L[IconDefinition source: vector | raster]
+    I --> L[IconDefinition source: vector or raster]
 ```
 
 ## 1. Calibrate crop boxes with the grid

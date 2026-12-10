@@ -12,8 +12,8 @@ now lives in `page.geometry`, so usually no changes are needed).
 ```mermaid
 flowchart TD
     P[PageDefinition] --> M{Mode}
-    M -->|fidelity| F[Embed native raster<br/>as base64 <image>]
-    M -->|vector| V[geometry → shapes<br/>nodes → <text><br/>images → <image><br/>icons → <image> SVG data URIs<br/>diagrams → lines]
+    M -->|fidelity| F[Embed native raster<br/>as a base64 image element]
+    M -->|vector| V[geometry → shapes<br/>nodes → text elements<br/>images and icons → embedded elements<br/>diagrams → lines]
     F --> S[svgDoc: viewBox 0 0 W H]
     V --> S
     S --> O[resvg / browser / file]
