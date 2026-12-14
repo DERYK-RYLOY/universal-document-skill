@@ -1,40 +1,43 @@
-﻿<div align="center">
+<div align="center">
 
-# Keep the bench lit
+# Support this work
 
-**Every repository here is free — forever.**
-Donations pay for the hours behind the next build.
+**Free forever. No paywall, no premium tier, no locked chapter.**
+Donations buy the hours behind the next build.
 
 [![MTN MoMo](https://img.shields.io/badge/%F0%9F%92%9B_MTN_MoMo-256780344722-FFCC00?style=for-the-badge)](SUPPORT.md)
-[![Crypto](https://img.shields.io/badge/%E2%9B%93_Crypto-wallets_below-627EEA?style=for-the-badge)](SUPPORT.md)
+[![Bitcoin](https://img.shields.io/badge/%E2%82%BF_Bitcoin-BTC-F7931A?style=for-the-badge)](SUPPORT.md)
+[![USDT](https://img.shields.io/badge/%E2%B1%AE_USDT-Tron_TRC20-26A17B?style=for-the-badge)](SUPPORT.md)
 [![MIT](https://img.shields.io/badge/License-MIT-3DA639?style=for-the-badge)](LICENSE)
 
 </div>
 
 ---
 
-## Why this exists
+## Active destinations — read this first
 
-The truth should not sit behind a paywall, and good tools should not die because
-nobody paid for the hours that made them.
+Only **three** endpoints are live:
 
-Everything published here — the decoded documents, the playbook, the reusable
-skill — is free to read, free to fork, free to use commercially. No account, no
-trial, no locked chapter, no "premium tier".
+| Way | Exact destination |
+|---|---|
+| 📱 MTN Uganda Mobile Money | `256780344722` |
+| ₿ Bitcoin | `bc1q7nqhrrj8k0w3ec34u5ghngmxjc634wy3rmxv3h` |
+| ₮ USDT on Tron (TRC-20) | `TLVtQLjwZUhV5NiR6EYX451JcWfKpoErYM` |
 
-What keeps it moving is people who found value and sent something back.
+The old crypto wallets are retired. **Do not send to any other address.**
+Ethereum / ERC-20, USDT on ERC-20, and any earlier BTC or TRON address are no
+longer monitored. Money sent there is gone and nobody can recover it. If a
+article, fork, screenshot, or cached page shows a different wallet, this file is
+the authority.
 
 ---
 
-## Two ways to support
+## Why this exists
 
-| | Way | Best for | Speed |
-|---|---|---|---|
-| 📱 | **MTN Uganda Mobile Money** | Most people, everywhere | Under a minute |
-| 🪙 | **Crypto** | Cross-border, no bank needed | One transfer |
+Good tools should not die because nobody paid for the hours that made them.
 
-Both go to the same person, building the same thing: more documents decoded,
-more guides written, more tools released free.
+Everything published here is free to read, fork, use, and modify. What keeps it
+moving is people who found value and sent something back. There is no minimum.
 
 ---
 
@@ -43,10 +46,6 @@ more guides written, more tools released free.
 <div align="center">
 
 <img src="assets/support/momo-card.png" alt="MTN MoMo support card — 256780344722" width="620">
-
-</div>
-
-<div align="center">
 
 ### `256780344722`
 
@@ -61,7 +60,7 @@ more guides written, more tools released free.
 3. Choose **Mobile User**.
 4. Enter `256780344722`.
 5. Enter the amount.
-6. (Optional) Add a note — `support skill`, `for the docs`, anything.
+6. (Optional) Add a note — `for the docs`, `keep the bench lit`, anything.
 7. Confirm the details.
 8. Enter your MoMo PIN. Done.
 
@@ -76,89 +75,61 @@ Same number, same result.
 <details>
 <summary><b>No MTN line?</b></summary>
 
-Any MTN agent can send to that number, and most mobile money wallets in the
-region can transfer to an MTN Uganda number directly. If yours cannot, use the
-crypto route below.
+Any MTN agent can send to that number, and most regional mobile money wallets
+can transfer to an MTN Uganda number directly. If yours cannot, use one of the
+two crypto routes below.
 
 </details>
 
-### No amount is too small
+---
 
-There is no minimum and no awkwardness. A small amount buys a real hour of
-research, a test render, or a fix that ships the same week. The size of the
-gesture matters more than the size of the number.
+## ₿ Bitcoin — BTC
+
+<div align="center">
+
+<img src="assets/support/crypto/btc.png" alt="Bitcoin wallet QR — scan to copy the address" width="360">
+
+</div>
+
+```
+bc1q7nqhrrj8k0w3ec34u5ghngmxjc634wy3rmxv3h
+```
+
+- **Network:** Bitcoin mainnet only
+- **Format:** Native SegWit (bech32), starts with `bc1q`
+- **Asset:** BTC only — no tokens, no other chain
+- **Starts:** `bc1q` · **Ends:** `xv3h`
 
 ---
 
-## Crypto — direct transfer
-
-Pick the coin, scan the code or copy the address, send on the listed network.
-
-<br/>
+## ₮ USDT — Tron (TRC-20)
 
 <div align="center">
 
-<img src="assets/support/crypto/btc.png" alt="Bitcoin wallet card — scan or copy" width="620">
+<img src="assets/support/crypto/usdt-trc20.png" alt="USDT Tron wallet QR — scan to copy the address" width="360">
 
 </div>
 
-### ₿ Bitcoin — BTC
-
 ```
-bc1q37qt0t2t8g2tx567ftzaks32j6s8wdnwuyqljg
+TLVtQLjwZUhV5NiR6EYX451JcWfKpoErYM
 ```
 
-Network: **Bitcoin** · Native SegWit (bech32) · no memo needed.
-
-<br/>
-
-<div align="center">
-
-<img src="assets/support/crypto/eth.png" alt="Ethereum wallet card — scan or copy" width="620">
-
-</div>
-
-### Ξ Ethereum — ETH
-
-```
-0xE328E327b87AD1db08120A4D719437d4cE8258f2
-```
-
-Network: **Ethereum (ERC-20)** · works for ETH, USDT, USDC and any ERC-20
-token sent on Ethereum.
-
-<br/>
-
-<div align="center">
-
-<img src="assets/support/crypto/usdt-trc20.png" alt="USDT Tron wallet card — scan or copy" width="620">
-
-</div>
-
-### ₮ USDT — Tron (TRC-20)
-
-```
-TWbEosxsSfVinvFMmZxgc7aSNjqtgMa34L
-```
-
-Network: **Tron (TRC-20)** · cheapest way to send USDT · no memo needed.
+- **Network:** Tron (TRC-20) only
+- **Asset:** USDT only
+- **Starts:** `TL` · **Ends:** `ErYM`
 
 ---
 
-### How to send, in four steps
+## The ten-second check before you send
 
-1. Open your wallet or exchange withdraw page.
-2. Choose the **exact network** shown above — BTC to Bitcoin, ETH to Ethereum,
-   USDT to **Tron (TRC-20)**.
-3. Paste the address (copy button on the code block), or scan the card's QR.
-4. Check the first four and last four characters match the card. Then confirm.
+1. Copy the address — never retype it from memory.
+2. Confirm the first four and last four characters against the card above.
+3. Choose the exact network: **Bitcoin** for BTC, **Tron (TRC-20)** for USDT.
+4. Send a small test amount first if your wallet supports it.
 
-> **One rule that saves money:** the network matters more than the coin.
-> USDT sent on ERC-20 to the TRC-20 address, or BTC on any other chain, cannot
-> be recovered by anyone. Match the network label exactly.
-
-Every address above is verified — QR code and text decode to the same string,
-with valid network checksums.
+> **The network matters more than the ticker.** USDT on Ethereum, BTC on a
+> wrapped chain, or any token other than those listed above will not arrive.
+> There is no recovery path for a wrong-chain transfer.
 
 ---
 
@@ -166,49 +137,32 @@ with valid network checksums.
 
 | Amount | What it becomes |
 |---|---|
-| **~$1–5** | An hour of reading and transcription at the bench |
+| **~$1–5** | An hour of reading, transcription, and verification |
 | **~$5–15** | A full 8K render and export cycle, proofed and re-run |
-| **~$15–50** | A new document decoded end to end and released free |
-| **~$50+** | A whole library project: decoded PDF + playbook chapter + reusable skill update |
+| **~$15–50** | A document decoded end to end and released free |
+| **~$50+** | A whole project: decoded PDF + playbook chapter + tool update |
 
-Money never buys a locked chapter. It buys **time**, and the time becomes public
-work.
-
----
-
-## What you are actually paying for
-
-- **Depth over speed.** Documents are read tile by tile, every label transcribed,
-  nothing guessed.
-- **Honesty built in.** Claims are labelled as claims. Upscales are labelled as
-  upscales. No fake detail, ever.
-- **Permanent free access.** MIT license on code and text. Fork it, mirror it,
-  teach from it.
-- **Corrections that land.** Report an error, and it gets fixed in the next push —
-  not queued behind a roadmap.
+Money never buys a locked file. It buys time, and the time becomes public work.
 
 ---
 
-## Free ways to help (just as valuable)
+## Free ways to help
 
-- ⭐ **Star the repo** — stars are how other people find it.
+- ⭐ **Star the repository** — it is how other people find it.
 - 🔗 **Share it** — one link in the right thread beats ten donations.
 - 🐛 **Open an issue** — every correction makes the next reader's life easier.
 - 🛠 **Send a fix** — a pull request costs nothing and lasts forever.
-- 📄 **Rebuild something with the skill** — then show it. Proof is the best
-  advertisement.
+- 📄 **Rebuild something with the skill** — then show it. Proof is the best ad.
 
 ---
 
 ## Supporters
 
-Names of supporters appear here with permission. Anonymous support is equally
-welcome and equally remembered.
+Names appear here with permission. Anonymous support is equally welcome and
+equally remembered.
 
 <div align="center">
 
 **Thank you for keeping the bench warm.**
-
-*— A145 style work, published free.*
 
 </div>

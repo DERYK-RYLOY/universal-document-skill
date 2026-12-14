@@ -10,7 +10,7 @@ set of generic Node/TypeScript tools, and an agent with vision.
 
 <div align="center">
 
-[![Support this work — MTN MoMo 256780344722](https://img.shields.io/badge/%F0%9F%92%9B_Support_this_work-MTN_MoMo_256780344722-FFCC00?style=for-the-badge&labelColor=1a1a1a)](SUPPORT.md)
+[![Support this work — MoMo / BTC / USDT](https://img.shields.io/badge/%F0%9F%92%9B_Support-MTN_MoMo_%7C_BTC_%7C_USDT-FFCC00?style=for-the-badge&labelColor=1a1a1a)](SUPPORT.md)
 [![Star this repository](https://img.shields.io/badge/%E2%AD%90_Star-this_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DERYK-RYLOY/universal-document-skill/stargazers)
 
 </div>
